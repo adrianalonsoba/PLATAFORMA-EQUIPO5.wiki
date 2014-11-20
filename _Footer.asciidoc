@@ -1,0 +1,3 @@
+20-11-2014 17:00
+Primera reunión, hemos decidido la primera versión de la plataforma, donde se va a situar el juego, el ranking y la barra de herramientas, así como qué datos nos interesan para realizar el sistema de ranking.
+Hemos concertado la próxima reunión para el 21-11-2014 a las 11:30
