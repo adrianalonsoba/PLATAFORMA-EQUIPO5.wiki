@@ -6,7 +6,9 @@ Esto es un trabajo de Ingeniería de Sistemas Informáticos de 4º de grado de I
 Participantes:
 
 •  Pablo Jiménez Sanz
+
 •  Adrián Alonso Barriuso 
+
 • Jesús Alonso Barrionuevo
 
 • Alberto Abades Hoyas
