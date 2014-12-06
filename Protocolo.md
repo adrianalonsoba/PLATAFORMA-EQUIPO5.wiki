@@ -7,24 +7,25 @@ Meteor hace uso de colecciones de datos para obtener este resultado. En nuestro 
 ![](http://i1179.photobucket.com/albums/x389/Oisin117/image-1_zps8d623cec.jpg)
 
 ## Manual
-        *  **matchFinish: ** 
 
-        *  **matchFinishCarcassone: **
+-matchFinish: 
 
-	* **nuevaPartida: **
+-matchFinishCarcassone: 
 
-	* **nuevoJugador: **
+-nuevaPartida:
+
+-nuevoJugador:
 	
-	* **comenzar: **
+-comenzar: 
 
-	* **robarFicha: **
+-robarFicha: 
 	
-	* **turnoActual: **
+-turnoActual: 
 	
-	* **cambiarTurno: **
+-cambiarTurno: 
 
-	* **colocarFicha: **
+-colocarFicha: 
 	
-	* **eliminarPartida: **
+-eliminarPartida: 
 
-        * JugadorArtificial:
+-JugadorArtificial:
