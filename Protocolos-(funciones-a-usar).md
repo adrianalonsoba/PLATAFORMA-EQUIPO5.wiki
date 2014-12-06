@@ -1,0 +1,1 @@
+Aquí ira un resumen de las funciones
