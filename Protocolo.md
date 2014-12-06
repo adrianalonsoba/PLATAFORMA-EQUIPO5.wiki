@@ -8,7 +8,7 @@ Meteor hace uso de colecciones de datos para obtener este resultado. En nuestro 
 
 ## Manual
 
--matchFinish: 
+**-matchFinish: **
 
 -matchFinishCarcassone: 
 
