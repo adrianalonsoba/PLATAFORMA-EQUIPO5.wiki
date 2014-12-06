@@ -1,1 +1,1 @@
-Aquí ira un resumen de las funciones
+![](http://i1179.photobucket.com/albums/x389/Oisin117/image-1_zps8d623cec.jpg)
