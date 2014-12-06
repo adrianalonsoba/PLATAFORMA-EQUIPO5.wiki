@@ -1,4 +1,4 @@
-# Colección
+## Colección
 
 Para el buen funcionamiento de la práctica es necesario hacer uso de Meteor, un sistema de sincronización que nos permite simular un servidor multiusuario de cualquier juego online, y que además permite partidas paralelas así como la interacción entre los jugadores.
 
