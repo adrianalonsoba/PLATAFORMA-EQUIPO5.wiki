@@ -27,4 +27,4 @@ Meteor hace uso de colecciones de datos para obtener este resultado. En nuestro 
 	
 	* **eliminarPartida: **
 
-        * **JugadorArtificial: **
+        * JugadorArtificial:
