@@ -25,19 +25,37 @@ id_game: id de la sala de uego o id del juego en cuestión
 -nuevoJugador:function(id_game,id_jugador,nombre). Añade un nuevo jugador a una partida [Funcion mejorable]
 
 id_game: id de la sala de juego
+
 id_jugador: jugador que se añade
+
 nombre: nombre del jugador que se añade
 	
--comenzar: 
+-comenzar: function(id_game,nIAs) Comienza una partida[Función mejorable]
 
--robarFicha: 
-	
--turnoActual: 
-	
--cambiarTurno: 
+id_game: id de la sala del juego
 
--colocarFicha: 
-	
--eliminarPartida: 
+nIAs: cantidad de IAS
 
--JugadorArtificial:
+-robarFicha: function(id_game) Saca una ficha de una partida en concreto
+
+id_game: nombre de la sala en la que robamos
+	
+-turnoActual: function(id_game). Función del turno en el que estamos
+
+id_game: id de la sala del juego
+	
+-cambiarTurno: function(id_game) Permite pasar turno
+
+id_game: id de la sala del juego
+
+-colocarFicha: function(id_game,pieza,posicion,giros). Permite colocar una ficha [IU]
+	
+-eliminarPartida: function(id_game). Elimina una partida [Función innecesaria]
+
+id_game: id de la sala del juego
+
+-JugadorArtificial: function(id_partida,id_jugador). Permite a la IA jugar
+
+id_partida: id de la sala del juego
+
+id_jugador: id de la IA que juega
