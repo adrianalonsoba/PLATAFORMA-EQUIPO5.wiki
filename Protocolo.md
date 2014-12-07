@@ -24,7 +24,9 @@ id_game: id de la sala de uego o id del juego en cuestión
 
 -nuevoJugador:function(id_game,id_jugador,nombre). Añade un nuevo jugador a una partida [Funcion mejorable]
 
-
+id_game: id de la sala de juego
+id_jugador: jugador que se añade
+nombre: nombre del jugador que se añade
 	
 -comenzar: 
 
