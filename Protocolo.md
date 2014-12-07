@@ -8,13 +8,23 @@ Meteor hace uso de colecciones de datos para obtener este resultado. En nuestro 
 
 ## Manual
 
--matchFinish: 
+-matchFinish: function(game, points). Registra una puntuación de un minijuego.
 
--matchFinishCarcassone: 
+game: id del minijuego al que vamos a registrar la puntuación
+points: puntuación en dicho minijuego
 
--nuevaPartida:
+-matchFinishCarcassone: function (state,points). Registra una puntuación de Carcassone
 
--nuevoJugador:
+state: string de valores ["ganada","abandonada","perdida"]
+points: puntos conseguidos en dicha partida
+
+-nuevaPartida: function(id_game). Crea una nueva partida
+
+id_game: id de la sala de uego o id del juego en cuestión
+
+-nuevoJugador:function(id_game,id_jugador,nombre). Añade un nuevo jugador a una partida [Funcion mejorable]
+
+
 	
 -comenzar: 
 
