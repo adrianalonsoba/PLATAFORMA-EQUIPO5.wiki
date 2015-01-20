@@ -13,10 +13,9 @@ Meteor hace uso de colecciones de datos para obtener este resultado. En nuestro 
 game: id del minijuego al que vamos a registrar la puntuación
 points: puntuación en dicho minijuego
 
--matchFinishCarcassone: function (state,points). Registra una puntuación de Carcassone
+-matchFinishCarcassone: function (Puntuaciones). Registra una puntuación de Carcassone, actualizando la base de datos de los puntos de los jugadores. También elimina la sala y borra todo rastro de dicha sala en la base JoinPlayer
 
-state: string de valores ["ganada","abandonada","perdida"]
-points: puntos conseguidos en dicha partida
+Puntuaciones: {user_id:(Lista de jugadores),puntos:(Puntos de los jugadores)}
 
 -nuevaPartida: function(id_game). Crea una nueva partida
 
